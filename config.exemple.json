@@ -1,0 +1,17 @@
+{
+  "webhookUrl": "COLLE_ICI_L_URL_DU_WEBHOOK_DISCORD",
+  "rappelMinutes": 60,
+  "seuils": {
+    "cpuPourcent": 90,
+    "ramPourcent": 90,
+    "disqueLibrePourcentMin": 10,
+    "certJoursAvantExpiration": 15
+  },
+  "connexionsEchouees": {
+    "seuil": 5,
+    "fenetreMinutes": 15
+  },
+  "services": ["Spooler"],
+  "hotes": ["1.1.1.1"],
+  "sites": ["github.com"]
+}

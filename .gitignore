@@ -1,0 +1,5 @@
+# Contient l'URL secrète du webhook : ne jamais la publier
+config.json
+etat.json
+*.log
+*.log.old
